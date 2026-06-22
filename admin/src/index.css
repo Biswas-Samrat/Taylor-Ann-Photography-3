@@ -1,0 +1,138 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Inter', 'Manrope', system-ui, sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+  --color-cream: #fbf6ed;
+  --color-beige: #e7dac8;
+  --color-background: #f5efe5;
+  --color-charcoal: #171717;
+  --color-muted: #746c62;
+  --color-cream-muted: #d9c8b4;
+  --color-gold: #b9895d;
+  --color-gold-dark: #8a623f;
+  --color-sage: #6f7b5f;
+  --color-rose: #8f4d43;
+  --color-wine: #5b2e35;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: #f5efe5;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-sans);
+  color: #171717;
+  background:
+    radial-gradient(circle at top right, rgba(111, 123, 95, 0.14), transparent 34rem),
+    linear-gradient(180deg, #fbf6ed 0%, #f5efe5 100%);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  margin: 0;
+  font-family: var(--font-serif);
+  line-height: 1.1;
+  letter-spacing: 0;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: #5b2e35;
+  color: #fbf6ed;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5efe5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c7b8a4;
+  border: 2px solid #f5efe5;
+  border-radius: 999px;
+}
+
+:focus-visible {
+  outline: 3px solid rgba(185, 137, 93, 0.55);
+  outline-offset: 3px;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+th {
+  white-space: nowrap;
+}
+
+tr {
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.gold-divider,
+.wine-divider,
+.olive-divider,
+.red-divider {
+  width: 4rem;
+  height: 2px;
+  background: linear-gradient(90deg, #b9895d, #8f4d43);
+}
+
+.glass {
+  background: rgba(251, 246, 237, 0.82);
+  border: 1px solid rgba(231, 218, 200, 0.88);
+  backdrop-filter: blur(18px);
+  box-shadow: 0 24px 70px rgba(23, 23, 23, 0.08);
+}
+
+.line-clamp-1,
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.line-clamp-1 { -webkit-line-clamp: 1; }
+.line-clamp-2 { -webkit-line-clamp: 2; }
+
+@media (max-width: 760px) {
+  main {
+    padding: 1rem !important;
+  }
+}
